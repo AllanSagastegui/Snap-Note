@@ -59,8 +59,6 @@ dependencies {
 
     implementation(libs.mlkit.text.recognition)
 
-    implementation(libs.algolia.client)
-
     testImplementation(libs.junit)
     testImplementation(libs.mockito.kotlin)
     testImplementation(libs.kotlinx.coroutines.test)

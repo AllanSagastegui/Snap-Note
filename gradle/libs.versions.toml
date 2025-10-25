@@ -19,7 +19,6 @@ workmanager = "2.11.0"
 hiltWork = "1.3.0"
 firebaseBom = "34.4.0"
 mlkit = "18.0.3"
-algolia = "7.27.0"
 turbine = "1.2.1"
 mockito = "6.1.0"
 coroutinesTest = "1.10.2"
@@ -65,8 +64,6 @@ firebase-firestore = { module = "com.google.firebase:firebase-firestore" }
 workmanager-ktx = { module = "androidx.work:work-runtime-ktx", version.ref = "workmanager" }
 
 mlkit-text-recognition = { module = "com.google.mlkit:text-recognition", version.ref = "mlkit" }
-
-algolia-client = { module = "com.algolia:algoliasearch-client-kotlin", version.ref = "algolia" }
 
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutinesTest" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutinesTest" }
