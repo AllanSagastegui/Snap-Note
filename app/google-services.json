@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976695161405",
+    "project_id": "snapnote-d6ae6",
+    "storage_bucket": "snapnote-d6ae6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976695161405:android:8036690a70086b85ec3054",
+        "android_client_info": {
+          "package_name": "pe.ask.snapnote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDutkCZf7xVauqR-gxQOS7zjXBIp2uIaPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
